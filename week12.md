@@ -16,3 +16,5 @@ I think my biggest mistake this week was getting carried away with all the diffe
 
 This is also when I fixed my R with the following CSV as introduced to by Prof witht the math (oldtime -new time) / oldtime) x 100 for the percentage 
 [Click to view R](r.csv)
+
+Another failure was taking 25 minutes trying to figure out why I couldn't hyperlink just to find out I hadn't given this week 12 a . md file. Gotta do that for 10/11/13 now.
