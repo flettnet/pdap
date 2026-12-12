@@ -21,7 +21,7 @@ For the 100m this would be:
 
 My original approach to R had the data hard coded into the script. Separating the data into a CSV file means the numbers can be changed without having to rewrite the script.
 
-[View my CSV file](R.csv)
+[See the R](R.csv)
 
 One thing I have to be careful about is what these numbers actually mean. The methods used to time races have changed, as have training and track surfaces. I can't attribute these percentage differences to spikes alone.
 
